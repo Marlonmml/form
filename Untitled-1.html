@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html  lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <heater>
+        <h1>FORM</h1>
+        <h3>Complete este formulário, para canditatar-se ao magistério.</h3><br>
+       
+    </heater> 
+    <section id="form">
+        <h2>Preencha os campos abaixo:</h2> <br>
+        
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" required><br>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" required><br>
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" required><br>
+        <label for="materia">Matéria que irá lecionar:</label>
+            <select type="materia" id="materia" name="materia" required>
+                <option value="matematica">Matemática</option>
+                <option value="portugues">Português</option>
+                <option value="biologia">Biologia</option>
+                <option value="ciencias">Ciências</option>
+                <option value="historia">História</option>
+                <option value="geografia">Geografia</option>
+                <option value="artes">Artes</option>
+            </select><br>
+        <label for="nivel">Nível de escolaridade:</label>
+            <select type="nivel" id="nivel" name="nivel" required>
+                <option value="superior.comp">Ensino superior completo</option>
+                <option value="curs.mestrado">Cursando mestrado</option>
+                <option value="mestrado.comp">Mestrado completo</option>
+                <option value="curs.doutorado">Cursando doutorado</option>
+                <option value="doutorado.comp">Doutorado completo</option>
+            </select><br>
+        <label for="descricao">Descrição sobre si mesmo:</label><br>
+        <textarea name="descricao" id="descricao" maxlength="200" cols="20" rows="5" required></textarea><br>
+        <input type="button" value="Ok"><br>
+    </section><br>
+    <footer>
+        <input type="checkbox" id="confirme" name="confirme" required>
+        <label for="confirme">Confirmo a veracidade dos dados informados</label><br>
+        <input type="checkbox" id="inscricao" name="inscricao" required>
+        <label for="inscricao">Desejo receber atualizações em meu e-mail</label><br>
+        <div>
+            <input type="button" onclick="alert('Formulário enviado! BOA SORTE!')" value="Enviar formulário">
+        </div>
+        </footer>
+</body>
+</html>
